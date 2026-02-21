@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "639523272377",
+    "project_id": "practice1-fb",
+    "storage_bucket": "practice1-fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639523272377:android:4fce04de3f5bf642df4d68",
+        "android_client_info": {
+          "package_name": "com.example.practice1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "639523272377-fck2j73pecj73aiubk73t7lrci2nnuh0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzoH9sY_frrVKgV2L-RB5UDI-tiCfu04A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "639523272377-fck2j73pecj73aiubk73t7lrci2nnuh0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

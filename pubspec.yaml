@@ -1,0 +1,41 @@
+name: practice1
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.19.0
+
+  # UI icons
+  cupertino_icons: ^1.0.8
+
+  # State management
+  get: ^4.6.6
+
+  # Firebase
+  firebase_core: ^3.11.0
+  firebase_auth: ^5.4.2
+  google_sign_in: ^6.2.2
+
+  # Local storage
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Recommended lint rules
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/pic/
